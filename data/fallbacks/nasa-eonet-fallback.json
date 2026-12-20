@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "id": "EONET_6912",
+      "title": "Bay of Bengal Deep Depression & Severe Storm",
+      "category": "severeStorms",
+      "categoryLabel": "Severe Storms",
+      "date": "2026-12-19T18:00:00Z",
+      "latitude": 13.8,
+      "longitude": 85.4,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6918",
+      "title": "Central India Agricultural & Forest Fire Cluster",
+      "category": "wildfires",
+      "categoryLabel": "Wildfires",
+      "date": "2026-12-20T04:30:00Z",
+      "latitude": 21.9,
+      "longitude": 79.6,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6923",
+      "title": "Mount Etna Elevated Thermal Activity",
+      "category": "volcanoes",
+      "categoryLabel": "Volcanoes",
+      "date": "2026-12-18T11:20:00Z",
+      "latitude": 37.75,
+      "longitude": 14.99,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6929",
+      "title": "Western Pacific Tropical Cyclone",
+      "category": "severeStorms",
+      "categoryLabel": "Severe Storms",
+      "date": "2026-12-19T22:10:00Z",
+      "latitude": 16.4,
+      "longitude": 132.1,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6935",
+      "title": "Sakurajima Ash Emission Advisory",
+      "category": "volcanoes",
+      "categoryLabel": "Volcanoes",
+      "date": "2026-12-19T08:45:00Z",
+      "latitude": 31.59,
+      "longitude": 130.65,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6941",
+      "title": "Weddell Sea Tabular Iceberg Drift A-81",
+      "category": "seaLakeIce",
+      "categoryLabel": "Sea & Lake Ice",
+      "date": "2026-12-17T14:00:00Z",
+      "latitude": -63.4,
+      "longitude": -47.2,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6946",
+      "title": "Western Australia Bushfire Complex",
+      "category": "wildfires",
+      "categoryLabel": "Wildfires",
+      "date": "2026-12-20T02:15:00Z",
+      "latitude": -24.1,
+      "longitude": 119.5,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    },
+    {
+      "id": "EONET_6952",
+      "title": "North Atlantic Extra-Tropical Low",
+      "category": "severeStorms",
+      "categoryLabel": "Severe Storms",
+      "date": "2026-12-19T15:30:00Z",
+      "latitude": 52.3,
+      "longitude": -21.8,
+      "sourceUrl": "https://eonet.gsfc.nasa.gov/"
+    }
+  ]
+}

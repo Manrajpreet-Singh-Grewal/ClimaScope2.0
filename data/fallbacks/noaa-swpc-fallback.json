@@ -1,0 +1,54 @@
+{
+  "kpCurrent": 4.33,
+  "kpSeries": [
+    { "time": "00:00", "kp": 2.33 },
+    { "time": "03:00", "kp": 2.67 },
+    { "time": "06:00", "kp": 3.0 },
+    { "time": "09:00", "kp": 3.67 },
+    { "time": "12:00", "kp": 4.0 },
+    { "time": "15:00", "kp": 4.67 },
+    { "time": "18:00", "kp": 4.33 },
+    { "time": "21:00", "kp": 4.33 }
+  ],
+  "solarWindSpeed": 518,
+  "solarWindDensity": 7.4,
+  "solarWindSeries": [
+    { "time": "00:00", "speed": 438, "density": 5.2 },
+    { "time": "02:00", "speed": 445, "density": 5.6 },
+    { "time": "04:00", "speed": 462, "density": 6.1 },
+    { "time": "06:00", "speed": 479, "density": 6.9 },
+    { "time": "08:00", "speed": 495, "density": 7.8 },
+    { "time": "10:00", "speed": 512, "density": 8.3 },
+    { "time": "12:00", "speed": 506, "density": 7.6 },
+    { "time": "14:00", "speed": 524, "density": 7.9 },
+    { "time": "16:00", "speed": 531, "density": 7.2 },
+    { "time": "18:00", "speed": 518, "density": 7.4 }
+  ],
+  "alerts": [
+    {
+      "id": "noaa-swpc-w01",
+      "issuedAt": "2026-12-20T09:15:00Z",
+      "title": "Geomagnetic K-index of 4 Threshold Reached",
+      "severity": "watch",
+      "studentSummary": "Fast solar wind reached Earth's magnetic shield and pushed activity to Kp 4 (active, just below G1 storm level).",
+      "impacts": [
+        "Very minor GPS timing drift near polar flight paths",
+        "High-latitude auroras may dip slightly further south",
+        "Power grids and phones in India remain completely unaffected"
+      ],
+      "rawCode": "ALTK04"
+    },
+    {
+      "id": "noaa-swpc-r01",
+      "issuedAt": "2026-12-20T06:40:00Z",
+      "title": "Elevated Solar Wind High-Speed Stream",
+      "severity": "nominal",
+      "studentSummary": "A coronal hole stream is blowing charged particles toward Earth at ~518 km/s (above the calm ~350 km/s average).",
+      "impacts": [
+        "Satellites experience slightly increased upper-atmosphere drag",
+        "HF radio operators on polar routes should monitor signal noise"
+      ],
+      "rawCode": "WARK05"
+    }
+  ]
+}

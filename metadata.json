@@ -1,0 +1,6 @@
+{
+  "name": "ClimaScope",
+  "description": "Zero-login Climate & Space-Weather Claim-Tester, Live Telemetry Explorer, and Chart Lie Detector built for Class 8–12 students in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
