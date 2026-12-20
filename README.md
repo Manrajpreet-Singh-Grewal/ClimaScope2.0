@@ -34,11 +34,12 @@ npm start        # Run production server (node dist/server.js)
 Set `GEMINI_API_KEY` server-side in `.env` (never client-side / never `VITE_`) to enable natural-language phrasing of verified JSON statistics. Without a key, ClimaScope serves crisp deterministic explanations in English, Hindi, and Punjabi automatically.
 
 ## Deploy to Vercel
-ClimaScope includes a Vercel Serverless Function adapter (`api/index.ts`) wrapping the shared Express API (`lib/apiApp.ts`) and routing config (`vercel.json`):
-1. Push the updated repository (including `api/index.ts`, `lib/apiApp.ts`, and `vercel.json`) to GitHub so Vercel triggers a new deployment.
+ClimaScope includes a pre-bundled, self-contained Vercel Serverless Function (`api/index.js`, built from `lib/vercelEntry.ts` + `lib/apiApp.ts`) and routing config (`vercel.json`):
+1. Push the updated repository (including `api/index.js` and `vercel.json`) to GitHub so Vercel triggers a new deployment.
 2. Do **not** configure any custom API base URL or link override — the frontend calls relative `/api/*` routes directly.
 3. Optionally add `GEMINI_API_KEY` under **Vercel Project Settings → Environment Variables** (server-side only, not `VITE_`) and redeploy.
 4. Visit `https://<your-vercel-url>/api/health` to confirm it returns `{"status":"ok","service":"ClimaScope",...}`.
+If you edit backend files under `lib/`, run `npm run build:vercel-api` (or `npm run build`) to regenerate `api/index.js`.
 
 ## Open-Science Attribution
 Data provided by **Open-Meteo (CC BY 4.0)**, **Copernicus ERA5**, **NASA LaRC POWER**, **NOAA SWPC**, and **NASA EONET v3**.

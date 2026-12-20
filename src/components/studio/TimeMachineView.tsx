@@ -61,7 +61,7 @@ export function TimeMachineView({ language, readingLevel }: TimeMachineViewProps
         setError({
           code: 'BACKEND_UNREACHABLE',
           message:
-            'The /api/timemachine endpoint returned a non-JSON response. Ensure api/index.ts and vercel.json are deployed together on Vercel.',
+            'The /api/timemachine endpoint returned a non-JSON response. Ensure api/index.js and vercel.json are deployed together on Vercel.',
         });
         return;
       }

@@ -125,7 +125,7 @@ export function StudioShell({
           setError({
             code: 'BACKEND_UNREACHABLE',
             message:
-              'The /api/claim endpoint returned a non-JSON response. Make sure api/index.ts and vercel.json are deployed together on Vercel, then verify /api/health returns JSON.',
+              'The /api/claim endpoint returned a non-JSON response. Make sure api/index.js and vercel.json are deployed together on Vercel, then verify /api/health returns JSON.',
           });
           setLoading(false);
           return;

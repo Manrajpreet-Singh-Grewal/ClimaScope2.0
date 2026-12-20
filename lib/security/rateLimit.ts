@@ -60,7 +60,7 @@ export function createRateLimitMiddleware(
     const ip =
       typeof forwarded === 'string'
         ? forwarded.split(',')[0].trim()
-        : req.ip || req.socket.remoteAddress || 'unknown';
+        : req.ip || req.socket?.remoteAddress || 'unknown';
 
     const result = checkRateLimit(bucket, ip, maxRequests, windowMs);
     if (!result.allowed) {

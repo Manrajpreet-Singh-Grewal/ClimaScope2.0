@@ -3,9 +3,8 @@
   "buildCommand": "vite build",
   "outputDirectory": "dist",
   "functions": {
-    "api/index.ts": {
-      "maxDuration": 30,
-      "includeFiles": "data/**"
+    "api/index.js": {
+      "maxDuration": 30
     }
   },
   "rewrites": [
