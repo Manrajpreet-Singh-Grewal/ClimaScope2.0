@@ -30,9 +30,6 @@ npm run build    # Production Vite + server bundle
 npm start        # Run production server (node dist/server.js)
 ```
 
-## Optional AI Environment Variable
-Set `GEMINI_API_KEY` server-side in `.env` (never client-side / never `VITE_`) to enable natural-language phrasing of verified JSON statistics. Without a key, ClimaScope serves crisp deterministic explanations in English, Hindi, and Punjabi automatically.
-
 ## Deploy to Vercel
 ClimaScope includes a pre-bundled, self-contained Vercel Serverless Function (`api/index.js`, built from `lib/vercelEntry.ts` + `lib/apiApp.ts`) and routing config (`vercel.json`):
 1. Push the updated repository (including `api/index.js` and `vercel.json`) to GitHub so Vercel triggers a new deployment.
